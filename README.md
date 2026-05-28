@@ -1,6 +1,6 @@
 # 🚀 Missão Espacial
 
-Projeto escolar de aplicação web fullstack com tema espacial. O backend é uma API REST em Java com Spring Boot, que se integra às APIs públicas da NASA. O frontend será desenvolvido em React + TypeScript + TailwindCSS.
+Projeto de aplicação web fullstack com tema espacial. O backend é uma API REST em Java com Spring Boot, que se integra às APIs públicas da NASA. O frontend será desenvolvido em React + TypeScript + TailwindCSS.
 
 ---
 
